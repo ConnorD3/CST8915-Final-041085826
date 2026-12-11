@@ -4,7 +4,10 @@
 
 ---
 ![Architecture Diagram](./diagram.png)
-[Video](https://youtu.be/QhZZPj7vIZs)
+
+---
+
+[Video Demonstration](https://youtu.be/QhZZPj7vIZs)
 
 ---
 ## Application Components
